@@ -1,0 +1,171 @@
+[
+  {
+    "id": "m1",
+    "slug": "big-buck-bunny-2008",
+    "title": "Big Buck Bunny",
+    "year": 2008,
+    "country": [
+      "Netherlands"
+    ],
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "poster": "https://via.placeholder.com/600x900?text=Big+Buck+Bunny",
+    "backdrop": "https://via.placeholder.com/1200x500?text=Big+Buck+Bunny+Backdrop",
+    "rating": 7.1,
+    "type": "movie",
+    "description": "Một chú thỏ to xác quyết định dạy cho bầy sóc láo toét một bài học nhớ đời.",
+    "episodes": [
+      {
+        "id": "e1",
+        "title": "Full Movie",
+        "number": 1,
+        "duration": 600,
+        "serverSources": [
+          {
+            "id": "s1",
+            "label": "CDN 1",
+            "type": "hls",
+            "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+            "subtitles": [
+              {
+                "lang": "vi",
+                "label": "Vietsub",
+                "url": "/subs/bbb.vi.vtt"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m2",
+    "slug": "tears-of-steel-2013",
+    "title": "Tears of Steel",
+    "year": 2013,
+    "country": [
+      "Netherlands"
+    ],
+    "genres": [
+      "Sci-Fi",
+      "Short"
+    ],
+    "poster": "https://via.placeholder.com/600x900?text=Tears+of+Steel",
+    "backdrop": "https://via.placeholder.com/1200x500?text=Tears+of+Steel+Backdrop",
+    "rating": 6.8,
+    "type": "movie",
+    "description": "Khoa học viễn tưởng ngắn do Blender Foundation sản xuất.",
+    "episodes": [
+      {
+        "id": "e1",
+        "title": "Full Movie",
+        "number": 1,
+        "duration": 730,
+        "serverSources": [
+          {
+            "id": "s1",
+            "label": "CDN 1",
+            "type": "hls",
+            "url": "https://test-streams.mux.dev/tears-of-steel/playlist.m3u8"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m3",
+    "slug": "legend-of-dragon-city-s1",
+    "title": "Legend of Dragon City",
+    "year": 2024,
+    "country": [
+      "China"
+    ],
+    "genres": [
+      "Anime",
+      "Fantasy",
+      "3D"
+    ],
+    "poster": "https://via.placeholder.com/600x900?text=Legend+of+Dragon+City",
+    "backdrop": "https://via.placeholder.com/1200x500?text=Legend+of+Dragon+City",
+    "rating": 8.0,
+    "type": "series",
+    "description": "Hoạt hình 3D Trung Quốc: thiếu niên và bí ẩn long thành.",
+    "episodes": [
+      {
+        "id": "s1e1",
+        "title": "Tập 1: Thức tỉnh",
+        "number": 1,
+        "serverSources": [
+          {
+            "id": "s1",
+            "label": "CDN 1",
+            "type": "hls",
+            "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+          }
+        ]
+      },
+      {
+        "id": "s1e2",
+        "title": "Tập 2: Long châu",
+        "number": 2,
+        "serverSources": [
+          {
+            "id": "s1",
+            "label": "CDN 1",
+            "type": "hls",
+            "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+          }
+        ]
+      },
+      {
+        "id": "s1e3",
+        "title": "Tập 3: Thành chiến",
+        "number": 3,
+        "serverSources": [
+          {
+            "id": "s1",
+            "label": "CDN 1",
+            "type": "hls",
+            "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m4",
+    "slug": "mecha-chronicles-2025",
+    "title": "Mecha Chronicles",
+    "year": 2025,
+    "country": [
+      "Japan"
+    ],
+    "genres": [
+      "Anime",
+      "Action",
+      "Mecha"
+    ],
+    "poster": "https://via.placeholder.com/600x900?text=Mecha+Chronicles",
+    "backdrop": "https://via.placeholder.com/1200x500?text=Mecha+Chronicles",
+    "rating": 8.3,
+    "type": "anime",
+    "description": "Thế chiến người máy – học sinh lái mecha cứu Trái Đất.",
+    "episodes": [
+      {
+        "id": "mc1",
+        "title": "Tập đặc biệt",
+        "number": 1,
+        "serverSources": [
+          {
+            "id": "s1",
+            "label": "CDN 1",
+            "type": "hls",
+            "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+          }
+        ]
+      }
+    ]
+  }
+]
