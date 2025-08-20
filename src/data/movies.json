@@ -169,10 +169,3 @@
     ]
   }
 ]
-{
-  "id": "s3",
-  "label": "CDN 2",
-  "type": "hls",
-  "url": "https://.../playlist.m3u8",
-  "subtitles": [{ "lang": "vi", "label": "Vietsub", "url": "/subs/xxx.vtt" }]
-}
